@@ -16,7 +16,7 @@ If not set to true (a button) to close the dialogbox will be generated.
 
 4.- opacity (optional)
 
-Full Example :
+##### Full Example :
 
 With all of the 4 parameters
 
