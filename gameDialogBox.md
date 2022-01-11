@@ -20,11 +20,13 @@ Full Example :
 
 With all of the 4 parameters
 
+```javascript
 var dialog = new gameDialogBox("Hello sir","black",true,0.7);
-
+```
 
 ###### Example :
 ```javascript
+var ph1 ="Hello i am gameBoxDialog library";
 
 var dialog1 = new gameDialogBox(ph1,"black")
 
