@@ -39,9 +39,8 @@ You can place the dialogue box where ever you wish by using the built-in class >
 As follow : 
 
 ```css
-<style type="text/css">
 .dialog-container{
 margin-top:300px;
 }
-</style>
+
 ```
