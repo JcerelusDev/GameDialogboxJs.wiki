@@ -34,7 +34,7 @@ var dialog1 = new gameDialogBox(ph1,"black")
 
 ### Good to know :
 
-You can place the dialogue box where ever you wish by using the built-in class >> .dialog-container in css.
+You can place the dialogue box where ever you wish by using the built-in class >> .dialog-container in your css.
 
 As follow : 
 
