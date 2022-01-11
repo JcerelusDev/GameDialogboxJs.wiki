@@ -31,3 +31,17 @@ var ph1 ="Hello i am gameBoxDialog library";
 var dialog1 = new gameDialogBox(ph1,"black")
 
 ```
+
+### Good to know :
+
+You can place the dialogue box where ever you wish by using the built-in class >> .dialog-container in css.
+
+As follow : 
+
+```css
+<style type="text/css">
+.dialog-container{
+margin-top:300px;
+}
+</style>
+```
