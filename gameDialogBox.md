@@ -13,7 +13,12 @@ deleteTime is use only if you want the box to disappear automatically.
 
 If not set to true (a button) to close the dialogbox will be generated.
 
-That button has an event handler with a giving function named (###remove).
+That button has an event handler with a giving function named .
+
+
+```markdown
+(###remove).
+```
 
 Do as follow :
 
