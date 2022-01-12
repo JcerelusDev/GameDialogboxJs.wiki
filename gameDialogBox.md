@@ -13,6 +13,20 @@ deleteTime is use only if you want the box to disappear automatically.
 
 If not set to true (a button) to close the dialogbox will be generated.
 
+That button has an event handler with a giving function named (###remove).
+
+Do as follow :
+
+```javascript
+function remove(e){
+document.body.removeChild(e.target.parentElement)
+}
+
+```
+
+
+To see how to use that built-in function,  go to the example folder for a full understanding.
+
 
 4.- opacity (optional)
 
