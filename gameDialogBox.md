@@ -6,7 +6,9 @@ That method allows us to build a cool text animation within a box.
 That method has 4 parameters
 
 1.- message
+
 2.- textColor
+
 3.- deleteTime (is a boolean that can be set to true, but by default it is set to false)
 
 deleteTime is use only if you want the box to disappear automatically.
