@@ -82,7 +82,7 @@ margin-top:300px;
 
 ```javascript
 let mess =`
-Hello dir, i hope you are not
+Hello sir, i hope you are not
 doing very well.`
 
 let mess2 =`
