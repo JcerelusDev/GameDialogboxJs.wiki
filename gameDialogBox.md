@@ -77,3 +77,54 @@ margin-top:300px;
 }
 
 ```
+
+### How to use the remove function ?
+
+```javascript
+let mess =`
+Hello dir, i hope you are not
+doing very well.`
+
+let mess2 =`
+Hello sir, You are not kind.`
+
+let mess3 =`
+Hello Shortest guys, stop fighting.`
+
+let mess4=`
+Hey leave us alone`
+
+
+var ph = new gameDialogBox(mess,"black",null,"Zelda")
+
+
+
+var textCount = 0
+
+function remove(e){
+textCount++
+
+if(textCount == 1){
+document.body.removeChild(e.currentTarget.parentElement)
+var ph2 = new gameDialogBox(mess2,"gold",null,"Pokemon")
+
+
+}
+
+
+if(textCount == 2){
+document.body.removeChild(e.currentTarget.parentElement)
+var ph3 = new gameDialogBox(mess3,"white",true,"Spiderman")
+
+
+setTimeout(function(){
+var ph4 = new gameDialogBox(mess4,"red",true)
+},6000)
+
+}
+
+
+
+
+}
+```
