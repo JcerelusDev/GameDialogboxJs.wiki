@@ -15,6 +15,8 @@ deleteTime is use only if you want the box to disappear automatically.
 
 If not set to true (a button) to close the dialogbox will be generated.
 
+
+
 That button has an event handler with a giving function named
 (remove).
 
@@ -29,6 +31,17 @@ document.body.removeChild(e.target.parentElement)
 }
 
 ```
+
+##### Important :
+
+If deleteTime not set to true, you don't have to use the following inside of the remove function : 
+
+```javascript
+function remove(e){
+document.body.removeChild(e.target.parentElement)
+}
+```
+
 
 4.-Speakername : Is used to display the name of the one who is speaking in the dialogue box
 . If not specified The system name will be display as Dialogue_Box.
