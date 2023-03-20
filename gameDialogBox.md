@@ -3,7 +3,7 @@ Welcome to the GameDialogboxJs wiki!
 That method allows us to build a cool text animation within a box.
 
 ### How to use 
-That method has 4 parameters
+That method has 6 parameters
 
 1.- message
 
@@ -50,14 +50,29 @@ To see how to use that built-in function,  go to the example folder for a full u
 
 
 5.- opacity (optional)
+  
+6.- textSpeed(optional) takes of the speed of the text either slow or fast, it's all on you.
+low value fast and high value slow .
+
+####Important 
+If you don't need opacity and you want to use textSpeed set opacity to null.
+textSpeed can take value from 0 to 60.
+
+
 
 ##### Full Example :
 
-With all of the 5 parameters
+With all of the 6 parameters
 
 ```javascript
-var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",0.7);
+var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",0.7,20);
 ```
+Or without opacity
+
+```javascript
+var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",null,20);
+```
+
 
 
 ###### Example :
