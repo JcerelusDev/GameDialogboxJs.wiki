@@ -21,8 +21,6 @@ That button has an event handler with a giving function named
 (remove).
 
 
-
-
 Do as follow :
 
 ```javascript
@@ -70,7 +68,7 @@ var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",0.7,20);
 Or without opacity
 
 ```javascript
-var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",null,20);
+var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",false,20);
 ```
 
 
@@ -79,7 +77,7 @@ var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",null,20);
 ```javascript
 var ph1 ="Hello i am gameBoxDialog library";
 
-var dialog1 = new gameDialogBox(ph1,"black")
+var dialog1 = new gameDialogBox(ph1,"black",true)
 
 ```
 if you don't want to use deleteTime set it to false
@@ -123,7 +121,7 @@ let mess4=`
 Hey leave us alone`
 
 
-var ph = new gameDialogBox(mess,"black",null,"Zelda")
+var ph = new gameDialogBox(mess,"black",false,"Zelda")
 
 
 
@@ -134,7 +132,7 @@ textCount++
 
 if(textCount == 1){
 document.body.removeChild(e.currentTarget.parentElement)
-var ph2 = new gameDialogBox(mess2,"gold",null,"Pokemon")
+var ph2 = new gameDialogBox(mess2,"gold",false,"Pokemon")
 
 
 }
