@@ -102,6 +102,8 @@ let message3 = new gameDialogBox(" hi","red",true,"JcerelusDev")
 ### Example with es6 module
 
 ```javascript
+import dialog from "./gamedialogbox.min.js"
+
 let message = new dialog.gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
