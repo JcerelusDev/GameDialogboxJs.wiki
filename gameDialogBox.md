@@ -4,7 +4,8 @@ That method allows us to build a cool text animation within a box.
 
 ### Version :
 
-There are two version for that library : 
+There are two versions for that library : 
+
 1.- cdn version
 
 2.- es6 module version
@@ -32,7 +33,7 @@ If not set to true (a button) to close the dialogbox will be generated.
 
 
 That button has an event handler with a giving method named
-(btnDialog.remove).
+(btnDialog.remove) that attach to every dialogbox.
 
 
 Do as follow :
@@ -85,6 +86,7 @@ var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",false,20);
 
 
 ###### Example with the cdn version :
+
 ```javascript
 let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
 .btnDialog.remove =(e)=>{
@@ -120,17 +122,16 @@ margin-top:300px;
 
 ```
 
-### How to use the remove f
-method ?
+### How to use the remove method ?
 
 ```javascript
 let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
-let message2 = new dialog.gameDialogBox(" hello","red",false,"JcerelusDev")
+let message2 = new gameDialogBox(" hello","red",false,"JcerelusDev")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
-let message3 = new dialog.gameDialogBox(" hi","red",true,"JcerelusDev")
+let message3 = new gameDialogBox(" hi","red",true,"JcerelusDev")
 }
 }
 
@@ -138,4 +139,4 @@ let message3 = new dialog.gameDialogBox(" hi","red",true,"JcerelusDev")
 
 ```
 
-As you can notice the remove methid is attach to every dialogbox button when deleteTime is set to false
+As you can notice the remove method is attach to every dialogbox button when deleteTime is set to false
