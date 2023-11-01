@@ -85,7 +85,7 @@ var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",false,20);
 
 
 
-###### Example with the cdn version :
+### Example with the cdn version :
 
 ```javascript
 let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
@@ -98,6 +98,22 @@ let message3 = new gameDialogBox(" hi","red",true,"JcerelusDev")
 }
 }
 ```
+
+### Example with es6 module
+
+```javascript
+let message = new dialog.gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
+document.body.removeChild(e.target.parentElement)
+let message2 = new dialog.gameDialogBox(" hello","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
+document.body.removeChild(e.target.parentElement)
+let message3 = new dialog.gameDialogBox(" hi","red",true,"JcerelusDev")
+}
+}
+
+```
+
 if you don't want to use deleteTime set it to false as shown above and the button will be added
 
 ###### Example :
