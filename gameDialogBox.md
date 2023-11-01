@@ -17,28 +17,25 @@ If not set to true (a button) to close the dialogbox will be generated.
 
 
 
-That button has an event handler with a giving function named
-(remove).
+That button has an event handler with a giving method named
+(btnDialog.remove).
 
 
 Do as follow :
 
 ```javascript
-function remove(e){
+let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
-}
+
 
 ```
 
 ##### Important :
 
-If deleteTime not set to true, you don't have to use the following inside of the remove function : 
+If deleteTime not set to true, you don't have to use the above method : 
 
-```javascript
-function remove(e){
-document.body.removeChild(e.target.parentElement)
-}
-```
+
 
 
 4.-Speakername : Is used to display the name of the one who is speaking in the dialogue box
@@ -73,20 +70,25 @@ var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",false,20);
 
 
 
-###### Example :
+###### Example with the cdn version :
 ```javascript
-var ph1 ="Hello i am gameBoxDialog library";
-
-var dialog1 = new gameDialogBox(ph1,"black",true)
-
+let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
+document.body.removeChild(e.target.parentElement)
+let message2 = new dialog.gameDialogBox(" hello","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
+document.body.removeChild(e.target.parentElement)
+let message3 = new dialog.gameDialogBox(" hi","red",true,"JcerelusDev")
+}
+}
 ```
-if you don't want to use deleteTime set it to false
+if you don't want to use deleteTime set it to false as shown above and the button will be added
 
 ###### Example :
 ```javascript
-var ph1 ="Hello i am gameBoxDialog library";
+var ph1 ="Hello i am gamedialogbox library";
 
-var dialog1 = new gameDialogBox(ph1,"black",false,"Mr Bot")
+let message1 = new gameDialogBox(ph1,"black",false,"Mr Bot")
 
 
 ```
@@ -104,53 +106,22 @@ margin-top:300px;
 
 ```
 
-### How to use the remove function ?
+### How to use the remove f
+method ?
 
 ```javascript
-let mess =`
-Hello sir, i hope you are not
-doing very well.`
-
-let mess2 =`
-Hello sir, You are not kind.`
-
-let mess3 =`
-Hello Shortest guys, stop fighting.`
-
-let mess4=`
-Hey leave us alone`
-
-
-var ph = new gameDialogBox(mess,"black",false,"Zelda")
-
-
-
-var textCount = 0
-
-function remove(e){
-textCount++
-
-if(textCount == 1){
-document.body.removeChild(e.currentTarget.parentElement)
-var ph2 = new gameDialogBox(mess2,"gold",false,"Pokemon")
-
-
+let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
+document.body.removeChild(e.target.parentElement)
+let message2 = new dialog.gameDialogBox(" hello","red",false,"JcerelusDev")
+.btnDialog.remove =(e)=>{
+document.body.removeChild(e.target.parentElement)
+let message3 = new dialog.gameDialogBox(" hi","red",true,"JcerelusDev")
 }
-
-
-if(textCount == 2){
-document.body.removeChild(e.currentTarget.parentElement)
-var ph3 = new gameDialogBox(mess3,"white",true,"Spiderman")
-
-
-setTimeout(function(){
-var ph4 = new gameDialogBox(mess4,"red",true)
-},6000)
-
 }
 
 
 
-
-}
 ```
+
+As you can notice the remove methid is attach to every dialogbox button when deleteTime is set to false
