@@ -2,6 +2,20 @@ Welcome to the GameDialogboxJs wiki!
 ### What is gameDialogBox ?
 That method allows us to build a cool text animation within a box.
 
+### Version :
+
+There are two version for that library : 
+1.- cdn version
+
+2.- es6 module version
+
+When using the import version
+```javascript
+import dialog from "./gamedialogbox.min.js"
+```
+
+Make sure you have the library locally by cloning the repo or downloading the gamedialogbox.min.js raw file here in github
+
 ### How to use 
 That method has 6 parameters
 
@@ -75,10 +89,10 @@ var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",false,20);
 let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
-let message2 = new dialog.gameDialogBox(" hello","red",false,"JcerelusDev")
+let message2 = new gameDialogBox(" hello","red",false,"JcerelusDev")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
-let message3 = new dialog.gameDialogBox(" hi","red",true,"JcerelusDev")
+let message3 = new gameDialogBox(" hi","red",true,"JcerelusDev")
 }
 }
 ```
