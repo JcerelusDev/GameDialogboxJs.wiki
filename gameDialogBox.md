@@ -18,7 +18,7 @@ import dialog from "./gamedialogbox.min.js"
 Make sure you have the library locally by cloning the repo or downloading the gamedialogbox.min.js raw file here in github
 
 ### How to use 
-That method has 6 parameters
+That function has 7 parameters
 
 1.- message
 
@@ -63,6 +63,8 @@ To see how to use that built-in function,  go to the example folder for a full u
   
 6.- textSpeed(optional) takes of the speed of the text either slow or fast, it's all on you.
 low value fast and high value slow .
+
+7.- beat 
 
 ####Important 
 If you don't need opacity and you want to use textSpeed set opacity to null.
