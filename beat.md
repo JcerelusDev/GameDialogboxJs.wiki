@@ -16,6 +16,7 @@ this is the seventh parameter of the dialogbox, type of string .
 
 #### Example :
 
+```javascript
 let message = new dialog.gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev",null,50,"sawtooth")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
@@ -31,3 +32,4 @@ let message4 = new dialog.gameDialogBox(" Bad very bad","red",true,"JcerelusDev"
   }
 
 }
+```
