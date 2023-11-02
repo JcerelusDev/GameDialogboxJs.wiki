@@ -66,6 +66,9 @@ low value fast and high value slow .
 
 7.- beat 
 
+Learn
+ https://github.com/JcerelusDev/GameDialogboxJs/wiki/beat
+
 ####Important 
 If you don't need opacity and you want to use textSpeed set opacity to null.
 textSpeed can take value from 0 to 60.
