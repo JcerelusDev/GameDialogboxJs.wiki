@@ -66,8 +66,7 @@ low value fast and high value slow .
 
 7.- beat 
 
-Learn about beat here
- <a href="https://github.com/JcerelusDev/GameDialogboxJs/wiki/beat">Learn about beat here</a>
+ <a href="https://github.com/JcerelusDev/GameDialogboxJs/wiki/beat">Learn about beat</a>
 
 ####Important 
 If you don't need opacity and you want to use textSpeed set opacity to null.
