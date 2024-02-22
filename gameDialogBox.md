@@ -39,7 +39,7 @@ That button has an event handler with a giving method named
 Do as follow :
 
 ```javascript
-let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev",0.5,60,"sine")
+let message = new dialog.gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev",0.5,60,"sine")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
 }
@@ -54,14 +54,14 @@ If deleteTime not set to true, you don't have to use the above method :
 
 
 4.-Speakername : Is used to display the name of the one who is speaking in the dialogue box
-. If not specified The system name will be display as Dialogue_Box.
+. If not specified The system name will be display as Dialog_Box.
 
 To see how to use that built-in function,  go to the example folder for a full understanding.
 
 
 5.- opacity (optional)
   
-6.- textSpeed(optional) takes of the speed of the text either slow or fast, it's all on you.
+6.- textSpeed(optional) takes care of the speed of the text either slow or fast, it's all on you.
 low value fast and high value slow .
 
 7.- beat 
@@ -79,12 +79,12 @@ textSpeed can take value from 0 to 60.
 With all of the 6 parameters
 
 ```javascript
-var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",0.7,20,"triangle");
+var dialog = new dialog.gameDialogBox("Hello sir","black",true,"Spiderman",0.7,20,"triangle");
 ```
 Or without opacity
 
 ```javascript
-var dialog = new gameDialogBox("Hello sir","black",true,"Spiderman",1,20,"sine");
+var dialog = new dialog.gameDialogBox("Hello sir","black",true,"Spiderman",1,20,"sine");
 ```
 
 
@@ -133,7 +133,7 @@ let message1 = new gameDialogBox(ph1,"black",false,"Mr Bot",0.5,60,"sine")
 
 ### Good to know :
 
-You can place the dialogue box where ever you wish by using the built-in class >> .dialog-container in your css.
+You can place the dialog box where ever you wish by using the built-in class >> .dialog-container in your css.
 
 As follow : 
 
