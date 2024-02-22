@@ -42,7 +42,7 @@ Do as follow :
 let message = new gameDialogBox(" hello world ,how are you doing today, i think the day is very awesome","red",false,"JcerelusDev",0.5,60,"sine")
 .btnDialog.remove =(e)=>{
 document.body.removeChild(e.target.parentElement)
-
+}
 
 ```
 
